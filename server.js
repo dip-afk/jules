@@ -13,7 +13,7 @@ app.listen(port,()=>{
 
 const dbconnection = async ()=>{
     await mongoose.connect("mongodb://localhost:27017/backend")
-    console.log("database connected successfully")
+    console.log("database connected successfully");
 }
 
 app.get("/",(req,res) =>{
